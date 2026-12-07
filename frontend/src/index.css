@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-accent: #027CBC;
+  --color-sky-surface: #E7F2FF;
+  --color-cyan-active: #06B6D4;
+  --color-status-ok: #16A34A;
+  --color-status-ok-surface: #DCFCE7;
+  --color-heavy-rain: #B91C1C;
+  --color-heavy-rain-surface: #FEE2E2;
+  --color-dry-spell: #C2410C;
+  --color-dry-spell-surface: #FFEDD5;
+
+  --color-light-primary: #005C55;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F766E;
+  --color-light-on-primary-container: #A3FAEF;
+  --color-light-secondary: #006398;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #5BB8FE;
+  --color-light-on-secondary-container: #00476E;
+  --color-light-tertiary: #7D4200;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A15600;
+  --color-light-on-tertiary-container: #FFE6D5;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F7FAF8;
+  --color-light-on-background: #181C1C;
+  --color-light-surface: #F7FAF8;
+  --color-light-surface-dim: #D7DBD9;
+  --color-light-surface-bright: #F7FAF8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F3;
+  --color-light-surface-container: #EBEFED;
+  --color-light-surface-container-high: #E5E9E7;
+  --color-light-surface-container-highest: #E0E3E1;
+  --color-light-on-surface: #181C1C;
+  --color-light-surface-variant: #D9E5E2;
+  --color-light-on-surface-variant: #3E4947;
+  --color-light-outline: #6E7977;
+  --color-light-outline-variant: #BDC9C6;
+  --color-light-inverse-surface: #2D3130;
+  --color-light-inverse-on-surface: #EEF1F0;
+  --color-light-inverse-primary: #80D5CB;
+  --color-light-scrim: #000000;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 28px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Geist", sans-serif;
+  --font-body: "Geist", sans-serif;
+  --font-label: "Geist", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes spin-once {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-once {
+  animation: spin-once 0.6s ease-out;
+}
