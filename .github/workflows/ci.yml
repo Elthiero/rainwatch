@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: rain
+          POSTGRES_PASSWORD: rain
+          POSTGRES_DB: rainwatch_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U rain"
+          --health-interval 5s
+          --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -v
+        env:
+          SECRET_KEY: ci-only-secret-not-for-production
+          DATABASE_URL: postgresql+asyncpg://rain:rain@localhost:5432/rainwatch_test
+          REDIS_URL: redis://localhost:6379/0
