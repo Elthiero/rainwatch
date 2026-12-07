@@ -103,7 +103,7 @@ rainwatch/
 ## Quickstart (5 Commands)
 
 ```bash
-git clone [https://github.com/elthiero/rainwatch.git](https://github.com/elthiero/rainwatch.git) && cd rainwatch
+git clone https://github.com/elthiero/rainwatch.git && cd rainwatch
 cp .env.example .env  # Set SECRET_KEY, ADMIN_EMAIL, and ADMIN_PASSWORD
 docker compose up -d --build
 docker compose run --rm api alembic upgrade head
