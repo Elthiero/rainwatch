@@ -1,27 +1,11 @@
-# Environments & Secrets
+# Root environment & secrets
 .env
 .env.*
 !.env.example
-.venv/
-venv/
 
-# Python caches & artifacts
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-*.egg-info/
-build/
-
-# Node & Vite Frontend
-node_modules/
-dist/
-dist-ssr/
-*.local
-
-# Logs & OS files
-*.log
+# OS & editor files
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+*.log

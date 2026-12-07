@@ -22,7 +22,7 @@ services:
       retries: 10
 
   api:
-    build: .
+    build: ./backend
     restart: unless-stopped
     env_file: .env
     environment:
@@ -37,7 +37,7 @@ services:
       - "127.0.0.1:8000:8000"
 
   worker:
-    build: .
+    build: ./backend
     restart: unless-stopped
     command: arq app.workers.tasks.WorkerSettings
     env_file: .env
